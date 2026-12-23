@@ -4,14 +4,43 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Tirunelveli Tour Packages & Taxi | RS Bala Cabs</title>
-<meta name="description" content="Explore temple, sightseeing, family and outstation travel options from Tirunelveli with RS Bala Cabs. Enquire about your trip.">
+<title>Tirunelveli Tour Packages & Cab Enquiries | RS Bala Cabs</title>
+<meta name="description" content="Explore temple tours, sightseeing trips, family travel, wedding transport, business travel and airport cab options from Tirunelveli with RS Bala Cabs.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.rsbcabs.in/toursm.html">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
 <!-- SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TaxiService",
+  "name": "RS Bala Cabs",
+  "url": "https://www.rsbcabs.in/toursm.html",
+  "telephone": "+91-9080893464",
+  "areaServed": {
+    "@type": "City",
+    "name": "Tirunelveli"
+  },
+  "provider": {
+    "@type": "LocalBusiness",
+    "name": "RS Bala Cabs",
+    "telephone": "+91-9080893464",
+    "areaServed": {
+      "@type": "City",
+      "name": "Tirunelveli"
+    }
+  },
+  "serviceType": [
+    "Local taxi service",
+    "Outstation cab service",
+    "Airport transfers",
+    "Temple tour transportation",
+    "Tourist transportation"
+  ]
+}
+</script>
 </head>
 
 <body>
@@ -32,6 +61,12 @@
 </header>
 
 
+<main>
+<section class="article">
+  <h1>Tirunelveli Tour Packages and Sightseeing Cab Enquiries</h1>
+  <p>Discover temple towns, waterfalls, hill destinations and coastal attractions around Tirunelveli. RS Bala Cabs accepts enquiries for sightseeing trips, pilgrimage travel, family outings, wedding transport and group journeys. Tell us your preferred places and travel date so your route and vehicle needs can be discussed.</p>
+</section>
+
 <!-- HERO IMAGE BELOW NAVBAR -->
 <section class="hero-banner">
   <img src="anime.jpg" alt="RS Bala Cabs Travel Banner">
@@ -40,32 +75,42 @@
 <section class="packages" style="background: linear-gradient(135deg, #89f7fe 0%, #89f7fe 50%, #66a6ff 100%);">
 
  <a href="temples.html" class="package-card">
-    <img src="temple.jpg" alt="Temple Package">
+    <img src="temple.jpg" alt="Temple tour destinations near Tirunelveli">
     <h3>Temple Package</h3>
   </a>
 
  <a href="tour.html" class="package-card">
-    <img src="falls.jpg" alt="Tour Package">
+    <img src="falls.jpg" alt="Sightseeing and waterfall tour destinations">
     <h3>Tour Package</h3>
   </a>
 
 
-  <section class="package-card">
-    <img src="wedding.jpeg" alt="Wedding Package">
+  <div class="package-card">
+    <img src="wedding.jpeg" alt="Wedding travel and guest transportation">
     <h3>Wedding Package</h3>
   </section> 
 
-  <section class="package-card">
-    <img src="business.jpg" alt="Business Package">
+  <div class="package-card">
+    <img src="business.jpg" alt="Business travel cab service">
     <h3>Business Package</h3>
   </section>
 
- <section class="package-card">
-   <img src="airport.jpg" alt="Airport Package">
+ <div class="package-card">
+   <img src="airport.jpg" alt="Airport pickup and drop cab service">
     <h3>Airport Package</h3>
-</section>
+</div>
 
 </section>
+
+<section class="article">
+  <h2>Choose a Trip That Matches Your Travel Plan</h2>
+  <p>Explore the temple tour page for pilgrimage destinations and the sightseeing page for places such as Courtallam, Papanasam, Manjolai and Kanyakumari. You can also enquire about airport transfers, wedding travel and business or group transportation from Tirunelveli.</p>
+  <h3>Plan Before You Travel</h3>
+  <p>For a booking enquiry, share your pickup point, destination list, travel date, preferred start time, passenger count and luggage requirements. For multi-stop trips, mention how long you plan to spend at each destination. Confirm vehicle availability and fare details before travel.</p>
+  <p><a href="tel:+919080893464">Call 9080893464</a> or <a href="https://wa.me/919080893464" target="_blank" rel="noopener noreferrer">send a WhatsApp enquiry</a>.</p>
+</section>
+
+</main>
 
 <!-- ===== FOOTER ===== -->
 
@@ -83,8 +128,8 @@
     <!-- Right – Social Icons -->
     <div class="footer-social">
       <a href="https://wa.me/9080893464" target="_blank" rel="noopener noreferrer" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
-      <a href="tel:9080893464"><i class="fas fa-phone-alt"class="phone"></i></a>
-      <a href="mailto:rsbcabstravels@gmail.com"class="gmail"><i class="fas fa-envelope"></i></a>
+      <a href="tel:9080893464" class="phone"><i class="fas fa-phone-alt"></i></a>
+      <a href="mailto:rsbcabstravels@gmail.com" class="gmail"><i class="fas fa-envelope"></i></a>
     </div>
 
   </div>
@@ -104,9 +149,9 @@
         <input type="text" id="custName" placeholder="Enter your name">
 
         <label>Mobile Number</label>
-        <input type="text" id="custMobile" type="tel" inputmode="tel" placeholder="Enter mobile number">
+        <input type="tel" id="custMobile" inputmode="tel" autocomplete="tel" placeholder="Enter mobile number">
 
-        <label>Description</label>
+        <label for="custMsg">Trip Details</label>
         <textarea id="custMsg" placeholder="Pickup, drop, time, etc..."></textarea>
 
         <button onclick="sendWhatsApp()" class="submit-btn">Submit</button>
