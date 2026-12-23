@@ -1,423 +1,388 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport"
-content="width=device-width, initial-scale=0.67, maximum-scale=1.0">
-<title>Our Services | RSB Cabs - Tirunelveli</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link rel="stylesheet" href="styles.css">
-<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <title>Cab Services in Tirunelveli | RS Bala Cabs</title>
+  <meta name="description" content="Book RS Bala Cabs in Tirunelveli for local travel, outstation trips, temple tours, airport transfers, weddings and group travel. Call or WhatsApp for bookings.">
+  <meta name="robots" content="index, follow">
 
-<style>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
+  <style>
+    /* Service page content */
+    .seo-content {
+      padding: 60px 10%;
+      background: linear-gradient(135deg, #89f7fe 0%, #89f7fe 50%, #66a6ff 100%);
+    }
+    .seo-white-box {
+      box-sizing: border-box;
+      width: 100%;
+      max-width: 1100px;
+      margin: auto;
+      padding: 45px 40px;
+      border-radius: 20px;
+      background: #fff;
+      box-shadow: 0 15px 35px rgba(0,0,0,.12);
+    }
+    .seo-white-box h1,
+    .seo-white-box h2 {
+      color: #005b96;
+      text-align: center;
+      margin: 0 0 20px;
+    }
+    .seo-white-box h2 { margin-top: 32px; }
+    .seo-white-box p,
+    .seo-white-box li {
+      color: #333;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+    .seo-white-box ul {
+      padding-left: 22px;
+    }
+    .seo-white-box li::marker { color: #005b96; }
+    .seo-white-box table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 25px;
+      background: #fff;
+    }
+    .seo-white-box th,
+    .seo-white-box td {
+      border: 1px solid #ccc;
+      padding: 12px;
+      text-align: center;
+    }
+    .seo-white-box th {
+      background: #005b96;
+      color: #fff;
+    }
+    .distance-table-wrap { overflow-x: auto; }
 
-/* ===== SEO SECTION BACKGROUND ===== */
-.seo-content{
-  padding:60px 10%;
-  background: linear-gradient(135deg, #89f7fe 0%, #89f7fe 50%, #66a6ff 100%);
-}
-
-@media (max-width: 768px) {
-  .seo-content {
-    padding: 40px 15px;   /* 🔥 FIX */
-  }
-}
-
-/* ===== WHITE CONTENT BOX (INDEX STYLE) ===== */
-.seo-white-box{
-  background:#ffffff;
-  padding:45px 40px;
-  border-radius:20px;
-  max-width:1100px;
-  margin:auto;
-  box-shadow:0 15px 35px rgba(0,0,0,0.12);
-}
-
-/* ===== HEADINGS ===== */
-.seo-white-box h1,
-.seo-white-box h2{
-  color:#005b96;   /* ✅ SAME AS INDEX */
-  text-align:center;
-  margin-bottom:20px;
-}
-
-/* ===== TEXT ===== */
-.seo-white-box p,
-.seo-white-box li{
-  color:#333;
-  font-size:16px;
-  line-height:1.8;
-}
-
-/* ===== LIST ===== */
-.seo-white-box ul{
-  padding-left:0;
-  list-style:none;
-}
-
-.seo-white-box li::before{
-  content:"✓ ";
-  color:#005b96;
-  font-weight:bold;
-}
-
-/* ===== TABLE ===== */
-.seo-white-box table{
-  width:100%;
-  border-collapse:collapse;
-  margin-top:25px;
-}
-
-.seo-white-box th,
-.seo-white-box td{
-  border:1px solid #ccc;
-  padding:12px;
-  text-align:center;
-}
-
-.seo-white-box th{
-  background:#005b96;
-  color:white;
-}
-
-
-/* ===== SERVICE PAGE ===== */
-
-.services-section{
-  padding:60px 8%;
-  background: linear-gradient(135deg, #89f7fe 0%, #89f7fe 50%, #66a6ff 100%);
-  text-align:center;
-}
-
-.services-section h2{
-  text-align:center;
-  font-size:36px;
-  color:#0a58ca;
-  margin-bottom:15px;
- text-align:center;
-}
-
-.services-section p{
-  text-align:center;
-  max-width:800px;
-  margin:0 auto 40px;
-  font-size:18px;
-  line-height:1.7;
-  color:#333;
- 
-}
-td {
-        text-align: center;
+    /* Moving car: keep wheel overlays anchored to the car image itself.
+       The car PNG already contains wheel positions; these overlays sit on
+       those same wheel centres and scale with the car on smaller screens. */
+    .road-hero {
+      position: relative;
+      width: 100%;
+      height: 320px;
+      overflow: hidden;
+      background: linear-gradient(#7ec8ff, #dff3ff);
+    }
+    .road-hero .city {
+      position: absolute;
+      left: 0;
+      bottom: 110px;
+      width: 500%;
+      height: 180px;
+      background: url("city.png") repeat-x;
+      background-size: contain;
+      animation: cityMove 3s linear infinite;
+      z-index: 1;
+    }
+    .road-hero .road {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 120px;
+      background: #546e7a;
+      z-index: 2;
+    }
+    .road-hero .car {
+      position: absolute;
+      z-index: 3;
+      left: 50%;
+      bottom: 15px;
+      transform: translateX(-50%);
+      width: min(420px, 92vw);
+      aspect-ratio: 4 / 3;
+    }
+    .road-hero .car-body {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .road-hero .wheel {
+      position: absolute;
+      width: 13.1%;
+      height: auto;
+      bottom: 29.2%;
+      animation: wheelSpin 1s linear infinite;
+      transform-origin: center;
+    }
+    .road-hero .wheel-left {
+      left: 12.2%;
+    }
+    .road-hero .wheel-right {
+      right: 18.6%;
+    }
+    @keyframes cityMove {
+      from { background-position-x: -1000px; }
+      to { background-position-x: 0; }
+    }
+    @keyframes wheelSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(-360deg); }
     }
 
-/* ===== SERVICE BOXES ===== */
-
-.service-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-  gap:25px;
-  margin-bottom:60px;
-  text-align:center;
-}
-
-.service-box{
-  background:#fff;
-  padding:25px;
-  border-radius:16px;
-  text-align:center;
-  box-shadow:0 10px 25px rgba(0,0,0,0.08);
-  transition:.3s;
-}
-
-.service-box:hover{
-  transform:translateY(-8px);
-}
-
-.service-box i{
-  font-size:40px;
-  color:#0d6efd;
-  margin-bottom:15px;
-}
-
-.service-box h3{
-  font-size:22px;
-  margin-bottom:10px;
-  color:#111;
-text-align:center;
-}
-
-.service-box p{
-  font-size:16px;
-  color:#555;
-  text-align:center;
-}
-
-
-
-</style>
+    @media (max-width: 768px) {
+      .seo-content { padding: 40px 15px; }
+      .seo-white-box { padding: 28px 18px; }
+      .seo-white-box h1 { font-size: 26px; }
+      .seo-white-box h2 { font-size: 22px; }
+      .seo-white-box p,
+      .seo-white-box li { font-size: 15px; }
+      .road-hero { height: 260px; }
+      .road-hero .road { height: 95px; }
+      .road-hero .city { bottom: 85px; height: 150px; }
+      .road-hero .car { bottom: 10px; width: min(360px, 96vw); }
+    }
+  </style>
 </head>
 
 <body>
-
-<!-- ===== HEADER ===== -->
-<header class="header">
-  <div class="logo-area">
-    <img src="logo.png" alt="RSB Cabs Logo">
-    <span class="brand-name">RSB CABS</span>
-  </div>
-
-  <nav class="navbar">
-    <a href="index.html">Home</a>
-    <a href="toursm.html">Tourism</a>
-    <a href="service.html" class="active" style="color: blue;">Services</a>
-    <a href="#contact">Contact</a>
-    <a href="#" class="btn" onclick="openform()">Book Now</a>
-  </nav>
-</header>
-
-<!-- ===== MOVING CAR HERO ===== -->
-<section class="road-hero">
-
-  <div class="city"></div>
-  <div class="road"></div>
-
-  <div class="car">
-    <img src="car.png" class="car-body">
-    <img src="wheel.png" class="wheel wheel-left">
-    <img src="wheel.png" class="wheel wheel-right">
-  </div>
-
-</section>
-
-<!-- ===== SEO SERVICE CONTENT ===== -->
-<section class="seo-content">
-<div class="seo-white-box">
-
-<h1>RSB Cabs – Best Cab Service in Tirunelveli</h1>
-
-<p>
-RSB Cabs is one of the most trusted and affordable cab services in Tirunelveli.
-We provide safe, comfortable and on-time taxi services for local travel,
-outstation trips, temple tours, airport pickup & drop, wedding functions
-and business travel. Our experienced drivers, well-maintained vehicles
-and customer-friendly support make us the preferred travel partner
-for thousands of customers in Tirunelveli district.
-</p>
-
-<p>
-If you are looking for <strong>reliable cabs in Tirunelveli</strong>,
-<strong>24/7 taxi service</strong>, or <strong>outstation cab booking</strong>,
-RSB Cabs is the right choice. We focus on customer satisfaction,
-transparent pricing and punctual service.
-</p>
-
-<h2>Why Choose RSB Cabs in Tirunelveli?</h2>
-
-<ul>
-  <li>✔ 24/7 cab availability in Tirunelveli</li>
-  <li>✔ Clean & well-maintained cars</li>
-  <li>✔ Professional & verified drivers</li>
-  <li>✔ Affordable pricing with no hidden charges</li>
-  <li>✔ Fast customer support & easy booking</li>
-  <li>✔ Best cab service for families, tourists & business travelers</li>
-</ul>
-change number 
-90808 93464
-<h2>Tirunelveli Cab Services We Offer</h2>
-
-<p>
-RSB Cabs offers a wide range of taxi services in and around Tirunelveli.
-Whether you need a short city ride or a long-distance outstation journey,
-we provide the right vehicle for your travel needs.contact for this numnber <strong>ph:-  9080893464</strong>
-</p>
-
-<ul>
-  <li>Local city cab service in Tirunelveli</li>
-  <li>Tirunelveli airport pickup & drop</li>
-  <li>Temple tour cab packages</li>
-  <li>Outstation cab service from Tirunelveli</li>
-  <li>Wedding & event cab services</li>
-  <li>Business & corporate travel cabs</li>
-</ul>
-
-<h2>Famous Tourist & Temple Places from Tirunelveli (Distance in KM)</h2>
-
-<p>
-Tirunelveli is surrounded by many famous temples, tourist places,
-hill stations and beach destinations. RSB Cabs provides comfortable
-outstation taxi services to all these locations.
-</p>
-
-<table border="1" cellpadding="10" cellspacing="0" style="background-color: white;" class="distance-table">
-<tr>
-  <th>Place Name</th>
-  <th>Distance from Tirunelveli</th>
-</tr>
-
-<tr><td>Nellaiappar Temple</td><td>3.4 KM</td></tr>
-<tr><td>Thiruchendur Murugan Temple</td><td>60 KM</td></tr>
-<tr><td>Kutralam Falls</td><td>60 KM</td></tr>
-<tr><td>Papanasam Dam</td><td>50 KM</td></tr>
-<tr><td>Manimuthar Falls</td><td>52 KM</td></tr>
-<tr><td>Agasthiyar Falls</td><td>55 KM</td></tr>
-<tr><td>Kanyakumari Amman Temple</td><td>85 KM</td></tr>
-<tr><td>Vivekananda Rock Memorial</td><td>86 KM</td></tr>
-<tr><td>Nava Thirupathi Temples</td><td>30 – 60 KM</td></tr>
-<tr><td>Nava Kailayam Temples</td><td>15 – 40 KM</td></tr>
-<tr><td>Kulasekarapattinam Mutharamman Temple</td><td>70 KM</td></tr>
-<tr><td>Tirunelveli High Court Maharaja Temple</td><td>42 KM</td></tr>
-<tr><td>Thoranamalai Murugan Temple</td><td>65 KM</td></tr>
-<tr><td>Tenkasi Kasi Viswanathar Temple</td><td>55 KM</td></tr>
-<tr><td>Shenbagadevi Falls</td><td>60 KM</td></tr>
-<tr><td>Kalakad Wildlife Sanctuary</td><td>45 KM</td></tr>
-<tr><td>Mundanthurai Tiger Reserve</td><td>55 KM</td></tr>
-<tr><td>Thoothukudi Beach</td><td>55 KM</td></tr>
-<tr><td>Our Lady of Snows Basilica, Tuticorin</td><td>52 KM</td></tr>
-<tr><td>St. Xavier’s Church, Kottar</td><td>88 KM</td></tr>
-
-</table>
-
-<h2>Book Cab in Tirunelveli with RSB Cabs</h2>
-
-<p>
-Booking a cab with RSB Cabs is simple and hassle-free. You can contact us
-anytime for instant booking, fare enquiry or travel assistance.
-Our team ensures safe travel, comfortable ride and timely service
-for every customer.
-</p>
-
-<p>
-<strong>RSB Cabs – Tirunelveli’s Best Travel Partner.</strong><br>
-Local | Outstation | Temple Tours | Airport Pickup & Drop
-</p>
-</div>
-</section>
-
-
-<section class="our-cars">
-    <h2>Our Cars</h2>
-
-    <div class="car-grid">
-
-        <div class="car-box">
-            <img src="toyattoetiyas.jpg" alt="Etios">
-            <h3>Toyota Etios</h3>
-            <p>Spacious | AC | Comfortable ride</p>
-        </div>
-
-        <div class="car-box">
-            <img src="innovacrysta.png" alt="Innova">
-            <h3>Innova Crysta</h3>
-            <p>Luxury | 7 Seater | Family trips</p>
-        </div>
-
-        <div class="car-box">
-            <img src="zias.jfif" alt="zias">
-            <h3>ciaz</h3>
-            <p>Budget friendly | Smooth drive</p>
-        </div>
-
-        <div class="car-box">
-            <img src="arbania.jpg" alt="Traveller">
-            <h3>tembo urbania 16/17 Seater</h3>
-            <p>Group tours | Marriage trips</p>
-        </div>
-
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo-area">
+      <img src="logo.png" alt="RS Bala Cabs logo">
+      <span class="brand-name">RS BALA CABS</span>
     </div>
-</section>
-<!-- ===== FOOTER ===== -->
 
-<footer class="footer">
-  <div class="footer-container">
-
-    <!-- Left – Navigation Links -->
-    <div class="footer-links">
+    <nav class="navbar" aria-label="Main navigation">
       <a href="index.html">Home</a>
-      <a href="tourism.html">Tourism</a>
-      <a href="#" class="footer-book-btn" onclick="openform()">Book Now</a>
+      <a href="toursm.html">Tourism</a>
+      <a href="service.html" class="active" aria-current="page">Services</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="#" class="btn" onclick="openform(); return false;">Book Now</a>
+    </nav>
+  </header>
+
+  <!-- MOVING CAR HERO -->
+  <section class="road-hero" aria-label="RS Bala Cabs vehicle animation">
+    <div class="city"></div>
+    <div class="road"></div>
+    <div class="car">
+      <img src="car.png" class="car-body" alt="RS Bala Cabs vehicle">
+      <img src="wheel.png" class="wheel wheel-left" alt="">
+      <img src="wheel.png" class="wheel wheel-right" alt="">
     </div>
-     <!-- Right – Social Icons -->
-    <div class="footer-social">
-      <a href="https://wa.me/9080893464" target="_blank" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
-      <a href="tel:9080893464" class="phone"><i class="fas fa-phone-alt"></i></a>
-      <a href="mailto:rsbcabstravels@gmail.com" class="gmail"><i class="fas fa-envelope"></i></a>
+  </section>
+
+  <!-- SEO SERVICE CONTENT -->
+  <main>
+    <section class="seo-content">
+      <div class="seo-white-box">
+        <h1>Cab Services in Tirunelveli – RS Bala Cabs</h1>
+
+        <p>
+          RS Bala Cabs provides cab and taxi services from Tirunelveli for
+          local travel, outstation trips, temple visits, airport transfers,
+          wedding functions and group journeys. Choose a suitable vehicle
+          for your trip and contact us to check availability and pricing.
+        </p>
+
+        <p>
+          If you are looking for a cab in Tirunelveli for a city journey or
+          an outstation trip, contact RS Bala Cabs for booking details,
+          pickup arrangements and fare information.
+        </p>
+
+        <h2>Why Contact RS Bala Cabs?</h2>
+        <ul>
+          <li>Cab booking for local and outstation travel</li>
+          <li>Vehicle options for families and groups</li>
+          <li>Temple tour and tourist-place travel</li>
+          <li>Airport pickup and drop arrangements</li>
+          <li>Booking enquiries by phone and WhatsApp</li>
+        </ul>
+
+        <h2>Cab Services We Offer from Tirunelveli</h2>
+        <p>
+          Contact us for vehicle availability and booking details for the
+          following travel requirements:
+        </p>
+        <ul>
+          <li>Local city cab service in Tirunelveli</li>
+          <li>Airport pickup and drop</li>
+          <li>Temple tour cab bookings</li>
+          <li>Outstation cab service</li>
+          <li>Wedding and event travel</li>
+          <li>Business and group travel</li>
+        </ul>
+
+        <h2>Tourist and Temple Places Around Tirunelveli</h2>
+        <p>
+          The following destinations are commonly considered for trips
+          from Tirunelveli. Distances are approximate and can vary according
+          to the pickup point and route. Please confirm the route distance
+          when booking.
+        </p>
+
+        <div class="distance-table-wrap">
+          <table class="distance-table">
+            <thead>
+              <tr>
+                <th scope="col">Place Name</th>
+                <th scope="col">Approximate Distance</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Nellaiappar Temple</td><td>3.4 KM</td></tr>
+              <tr><td>Thiruchendur Murugan Temple</td><td>60 KM</td></tr>
+              <tr><td>Kutralam Falls</td><td>60 KM</td></tr>
+              <tr><td>Papanasam Dam</td><td>50 KM</td></tr>
+              <tr><td>Manimuthar Falls</td><td>52 KM</td></tr>
+              <tr><td>Agasthiyar Falls</td><td>55 KM</td></tr>
+              <tr><td>Kanyakumari Amman Temple</td><td>85 KM</td></tr>
+              <tr><td>Vivekananda Rock Memorial</td><td>86 KM</td></tr>
+              <tr><td>Nava Thirupathi Temples</td><td>30–60 KM</td></tr>
+              <tr><td>Nava Kailayam Temples</td><td>15–40 KM</td></tr>
+              <tr><td>Kulasekarapattinam Mutharamman Temple</td><td>70 KM</td></tr>
+              <tr><td>Tirunelveli High Court Maharaja Temple</td><td>42 KM</td></tr>
+              <tr><td>Thoranamalai Murugan Temple</td><td>65 KM</td></tr>
+              <tr><td>Tenkasi Kasi Viswanathar Temple</td><td>55 KM</td></tr>
+              <tr><td>Shenbagadevi Falls</td><td>60 KM</td></tr>
+              <tr><td>Kalakad Wildlife Sanctuary</td><td>45 KM</td></tr>
+              <tr><td>Mundanthurai Tiger Reserve</td><td>55 KM</td></tr>
+              <tr><td>Thoothukudi Beach</td><td>55 KM</td></tr>
+              <tr><td>Our Lady of Snows Basilica, Tuticorin</td><td>52 KM</td></tr>
+              <tr><td>St. Xavier’s Church, Kottar</td><td>88 KM</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Book a Cab in Tirunelveli with RS Bala Cabs</h2>
+        <p>
+          Contact RS Bala Cabs to enquire about cab availability, fares,
+          pickup locations and travel plans. Share your pickup point,
+          destination, travel date and passenger count when booking.
+        </p>
+        <p>
+          <strong>RS Bala Cabs – Tirunelveli</strong><br>
+          Local Travel | Outstation Trips | Temple Tours | Airport Transfers
+        </p>
+      </div>
+    </section>
+
+    <section class="our-cars">
+      <h2>Our Cars</h2>
+      <div class="car-grid">
+        <div class="car-box">
+          <img src="toyattoetiyas.jpg" alt="Toyota Etios car">
+          <h3>Toyota Etios</h3>
+          <p>Air-conditioned car for comfortable travel</p>
+        </div>
+        <div class="car-box">
+          <img src="innovacrysta.png" alt="Toyota Innova Crysta">
+          <h3>Innova Crysta</h3>
+          <p>7-seater option for family trips</p>
+        </div>
+        <div class="car-box">
+          <img src="zias.jfif" alt="Maruti Suzuki Ciaz">
+          <h3>Ciaz</h3>
+          <p>Comfortable sedan for everyday journeys</p>
+        </div>
+        <div class="car-box">
+          <img src="arbania.jpg" alt="Force Urbania passenger vehicle">
+          <h3>Force Urbania – 16/17 Seater</h3>
+          <p>Group tours and event travel</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="footer-container">
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="toursm.html">Tourism</a>
+        <a href="#" class="footer-book-btn" onclick="openform(); return false;">Book Now</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://wa.me/9080893464" target="_blank" rel="noopener noreferrer" class="whatsapp" aria-label="WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:9080893464" class="phone" aria-label="Call">
+          <i class="fas fa-phone-alt"></i>
+        </a>
+        <a href="mailto:rsbcabstravels@gmail.com" class="gmail" aria-label="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
     </div>
-    
+    <div class="footer-copy">
+      © 2026 RS Bala Cabs – All Rights Reserved
+    </div>
+  </footer>
 
-  </div>
-
-  <div class="footer-copy">
-    © 2025 RSB Cabs & Travels – All Rights Reserved
-  </div>
-</footer>
-
-
-
-
-
-<!-- ===== POPUP FORM ===== -->
-<div id="bookingForm" class="popup">
+  <!-- BOOKING POPUP -->
+  <div id="bookingForm" class="popup" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
     <div class="popup-content">
-        <h2>Book Your Ride</h2>
+      <h2 id="bookingTitle">Book Your Ride</h2>
 
-        <label>Name</label>
-        <input type="text" id="custName" placeholder="Enter your name">
+      <label for="custName">Name</label>
+      <input type="text" id="custName" placeholder="Enter your name" autocomplete="name">
 
-        <label>Mobile Number</label>
-        <input type="text" id="custMobile" placeholder="Enter mobile number">
+      <label for="custMobile">Mobile Number</label>
+      <input type="tel" id="custMobile" placeholder="Enter mobile number" inputmode="numeric" autocomplete="tel">
 
-        <label>Description</label>
-        <textarea id="custMsg" placeholder="Pickup, drop, time, etc..."></textarea>
+      <label for="custMsg">Description</label>
+      <textarea id="custMsg" placeholder="Pickup, drop, date, time, etc."></textarea>
 
-        <button onclick="sendWhatsApp()" class="submit-btn">Submit</button>
-        <button onclick="closeForm()" class="close-btn">Close</button>
+      <button type="button" onclick="sendWhatsApp()" class="submit-btn">Submit</button>
+      <button type="button" onclick="closeForm()" class="close-btn">Close</button>
     </div>
-</div>
+  </div>
 
-<!-- ===== JAVASCRIPT ===== -->
-<script>
-function hitHeart() {
-  let img = document.getElementById("heartBtn");
-  img.src = "heart.jpg";
+  <script>
+    function openform() {
+      const form = document.getElementById("bookingForm");
+      if (form) form.style.display = "flex";
+    }
 
-  setTimeout(() => {
-    img.src = "heart.png";  // back to normal after animation
-  }, 1500);
-}
+    function closeForm() {
+      const form = document.getElementById("bookingForm");
+      if (form) form.style.display = "none";
+    }
 
+    function sendWhatsApp() {
+      const name = document.getElementById("custName").value.trim();
+      const mobile = document.getElementById("custMobile").value.trim();
+      const message = document.getElementById("custMsg").value.trim();
 
-function openform() {
-    document.getElementById("bookingForm").style.display = "flex";
-}
+      if (!name) {
+        alert("Please enter your name.");
+        document.getElementById("custName").focus();
+        return;
+      }
 
-function closeForm() {
-    document.getElementById("bookingForm").style.display = "none";
-}
+      if (!/^[0-9+\-\s]{10,15}$/.test(mobile)) {
+        alert("Please enter a valid mobile number.");
+        document.getElementById("custMobile").focus();
+        return;
+      }
 
-// Book Now button click
-document.getElementById("bookBtn").addEventListener("click", function (e) {
-    e.preventDefault(); // Link jump prevent
-    openform(); // Popup open
-});
+      const text = [
+        "RS BALA CABS - BOOKING REQUEST",
+        "",
+        "Name: " + name,
+        "Mobile: " + mobile,
+        "Details: " + (message || "Not provided")
+      ].join("\n");
 
-function sendWhatsApp() {
-    let name = document.getElementById("custName").value;
-    let mobile = document.getElementById("custMobile").value;
-    let msg = document.getElementById("custMsg").value;
+      const url = "https://wa.me/9080893464?text=" + encodeURIComponent(text);
+      window.open(url, "_blank", "noopener");
+    }
 
-    let finalMessage =
-        `RSB CABS BOOKING REQUEST:%0A%0AName: ${name}%0AMobile: ${mobile}%0ADetails: ${msg}`;
-
-    let phone = "9080893464";
-    window.open(`https://wa.me/${phone}?text=${finalMessage}`, "_blank");
-}
-</script>
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") closeForm();
+    });
+  </script>
 </body>
 </html>
-
-
-
-
-
