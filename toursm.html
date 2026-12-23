@@ -2,24 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=0.67, maximum-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>RSB Cabs - Tirunelveli Tourism</title>
+<title>Tirunelveli Tour Packages & Taxi | RS Bala Cabs</title>
+<meta name="description" content="Explore temple, sightseeing, family and outstation travel options from Tirunelveli with RS Bala Cabs. Enquire about your trip.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.rsbcabs.in/toursm.html">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
 <!-- SEO -->
-<meta name="keywords" content="
-Tirunelveli tourism,
-Kutralam waterfalls tour,
-Papanasam dam trip,
-Navathirupathi temples,
-Tirunelveli tourist places,
-RSB cabs tourism,
-Nava thirupathi tour package,
-Kutralam tour cab,
-Papanasam tourist places,
-Tenkasi tourist cabs">
 </head>
 
 <body>
@@ -27,13 +19,13 @@ Tenkasi tourist cabs">
 <!-- HEADER -->
 <header class="header">
    <div class="logo-area">
-        <img src="logo.png" alt="RSB Cabs Logo">
-        <span class="brand-name">RSB CABS</span>
+        <img src="logo.png" alt="RS Bala Cabs Logo">
+        <span class="brand-name">RS BALA CABS</span>
     </div>
   <nav>
     <a href="index.html">Home</a>
     <a href="toursm.html" class="active" style="color: blue;">Tourism</a>
-    <a href="service.html">service</a>
+    <a href="service.html">Services</a>
     <a href="#contact">Contact</a>
     <a href="#" class="btn" onclick="openform()">Book Now</a>
   </nav>
@@ -42,7 +34,7 @@ Tenkasi tourist cabs">
 
 <!-- HERO IMAGE BELOW NAVBAR -->
 <section class="hero-banner">
-  <img src="anime.jpg" alt="RSB Cabs Travel Banner">
+  <img src="anime.jpg" alt="RS Bala Cabs Travel Banner">
 </section>
 
 <section class="packages" style="background: linear-gradient(135deg, #89f7fe 0%, #89f7fe 50%, #66a6ff 100%);">
@@ -77,20 +69,20 @@ Tenkasi tourist cabs">
 
 <!-- ===== FOOTER ===== -->
 
-<footer class="footer">
+<footer class="footer" id="contact">
   <div class="footer-container">
 
     <!-- Left – Navigation Links -->
     <div class="footer-links">
       <a href="index.html">Home</a>
-      <a href="tourism.html">Tourism</a>
-      <a href="service.html">service</a>
+      <a href="toursm.html">Tourism</a>
+      <a href="service.html">Services</a>
       <a href="#" class="footer-book-btn" onclick="openform()">Book Now</a>
     </div>
 
     <!-- Right – Social Icons -->
     <div class="footer-social">
-      <a href="https://wa.me/9080893464" target="_blank" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://wa.me/9080893464" target="_blank" rel="noopener noreferrer" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
       <a href="tel:9080893464"><i class="fas fa-phone-alt"class="phone"></i></a>
       <a href="mailto:rsbcabstravels@gmail.com"class="gmail"><i class="fas fa-envelope"></i></a>
     </div>
@@ -98,7 +90,7 @@ Tenkasi tourist cabs">
   </div>
 
   <div class="footer-copy">
-    © 2025 RSB Cabs & Travels – All Rights Reserved
+    © 2026 RS Bala Cabs – All Rights Reserved
   </div>
 </footer>
 
@@ -112,7 +104,7 @@ Tenkasi tourist cabs">
         <input type="text" id="custName" placeholder="Enter your name">
 
         <label>Mobile Number</label>
-        <input type="text" id="custMobile" placeholder="Enter mobile number">
+        <input type="text" id="custMobile" type="tel" inputmode="tel" placeholder="Enter mobile number">
 
         <label>Description</label>
         <textarea id="custMsg" placeholder="Pickup, drop, time, etc..."></textarea>
@@ -125,29 +117,32 @@ Tenkasi tourist cabs">
 <!-- ===== JAVASCRIPT ===== -->
 <script>
 function openform() {
-    document.getElementById("bookingForm").style.display = "flex";
+    const form = document.getElementById("bookingForm");
+    if (form) form.style.display = "flex";
 }
 
 function closeForm() {
-    document.getElementById("bookingForm").style.display = "none";
+    const form = document.getElementById("bookingForm");
+    if (form) form.style.display = "none";
 }
 
-// Book Now button click
-document.getElementById("bookBtn").addEventListener("click", function (e) {
-    e.preventDefault(); // Link jump prevent
-    openform(); // Popup open
-});
-
 function sendWhatsApp() {
-    let name = document.getElementById("custName").value;
-    let mobile = document.getElementById("custMobile").value;
-    let msg = document.getElementById("custMsg").value;
+    const name = document.getElementById("custName").value.trim();
+    const mobile = document.getElementById("custMobile").value.trim();
+    const msg = document.getElementById("custMsg").value.trim();
 
-    let finalMessage =
-        `RSB CABS BOOKING REQUEST:%0A%0AName: ${name}%0AMobile: ${mobile}%0ADetails: ${msg}`;
+    if (!name || !mobile) {
+        alert("Please enter your name and mobile number.");
+        return;
+    }
+    if (!/^[0-9+\s-]{10,15}$/.test(mobile)) {
+        alert("Please enter a valid mobile number.");
+        return;
+    }
 
-    let phone = "9080893464";
-    window.open(`https://wa.me/${phone}?text=${finalMessage}`, "_blank");
+    const message = `RS BALA CABS - BOOKING ENQUIRY\n\nName: ${name}\nMobile: ${mobile}\nTrip Details: ${msg}`;
+    const phone = "919080893464";
+    window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`, "_blank", "noopener");
 }
 </script>
 </body>
