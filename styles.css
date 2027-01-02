@@ -1067,6 +1067,72 @@ welcome-text{
   }
 }
 
+/* ===== COMPACT MOBILE HEADER ===== */
+@media (max-width: 768px) {
+
+    .header {
+        display: flex;
+        flex-direction: column;
+        padding: 8px 10px;
+        gap: 5px;
+        width: 100%;
+    }
+
+    .logo-area {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        width: 100%;
+    }
+
+    .logo-area img {
+        width: 55px;
+        height: auto;
+    }
+
+    .brand-name {
+        font-size: 25px;
+        letter-spacing: 1px;
+        white-space: nowrap;
+    }
+
+    .header nav {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        align-items: center;
+        width: 100%;
+        gap: 5px;
+        margin-top: 5px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        white-space: nowrap;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .header nav::-webkit-scrollbar {
+        display: none;
+    }
+
+    .header nav a {
+        flex: 0 0 auto;
+        margin: 0;
+        padding: 7px 10px;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    .header nav .btn {
+        margin: 0;
+        padding: 7px 12px;
+    }
+}
+
+
 
 
 
